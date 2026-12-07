@@ -14,7 +14,6 @@ Sin nube, sin cuentas y sin rastreo.
 ## Lo que añade este fork
 
 | | |
-|---|---|
 | ➕ **Botones discretos** | en el menú lateral, crean notas de texto enriquecido (también con etiqueta) |
 | 🏷️ **Etiquetas al instante** | las etiquetas nuevas aparecen en el menú al momento |
 | 🚪 **Menú en cada arranque** | el menú lateral se abre automáticamente |
