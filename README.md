@@ -4,20 +4,15 @@
 
 # Local Material Notes
 
-Notas locales, simples y con material design.
-Sin nube, sin cuentas y sin rastreo.
-
-*Fork personal de [Local Material Notes](https://github.com/maelchiotti/LocalMaterialNotes)*
-
-</div>
-
 ## Lo que añade este fork
 
-| | |
-| ➕ **Botones discretos** | en el menú lateral, crean notas de texto enriquecido (también con etiqueta) |
-| 🏷️ **Etiquetas al instante** | las etiquetas nuevas aparecen en el menú al momento |
-| 🚪 **Menú en cada arranque** | el menú lateral se abre automáticamente |
-| ⚡ **Rendimiento** | mejoras en notas largas |
+| Característica | Descripción |
+| :--- | :--- |
+| ➕ **Botones discretos** | En el menú lateral, crean notas de texto enriquecido (también con etiqueta) |
+| 🏷️ **Etiquetas al instante** | Las etiquetas nuevas aparecen en el menú al momento |
+| 🚪 **Menú en cada arranque** | El menú lateral se abre automáticamente |
+| ⚡ **Rendimiento** | Mejoras en notas largas |
+
 
 ## Capturas
 
