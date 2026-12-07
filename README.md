@@ -26,7 +26,6 @@ Sin nube, sin cuentas y sin rastreo.
 <table>
   <tr>
     <td align="center"><img src="docs/screenshots/drawer.png" alt="Menú lateral" width="270"><br><em>Menú lateral con botones discretos</em></td>
-    <td align="center"><img src="docs/screenshots/etiqueta.png" alt="Etiqueta al instante" width="270"><br><em>Etiquetas nuevas visibles al instante</em></td>
   </tr>
 </table>
 </div>
